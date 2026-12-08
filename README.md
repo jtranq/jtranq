@@ -30,16 +30,6 @@
 <tr>
 <td width="50%" valign="top">
 <br>
-<p align="center"><a href="https://github.com/IntersectMBO/cardano-ledger"><img src="assets/logos/intersect.png" height="96" alt=""></a>
-</p>
-<h3 align="center"><a href="https://github.com/IntersectMBO/cardano-ledger">cardano-ledger</a></h3>
-<p>The core implementation of Cardano’s ledger rules governing transaction validation, staking rewards and on-chain governance, written in Haskell.</p>
-<p><img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/IntersectMBO/cardano-ledger/pull/6071">#6071 · Execute Plutus scripts from sub-transactions and count their ExUnits</a><br>
-<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/IntersectMBO/cardano-ledger/pull/6277">#6277 · Reject maximum pledge leverage updates below one</a><br>
-<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/IntersectMBO/cardano-ledger/pull/6280">#6280 · Include Dijkstra subtransaction outputs in <code>producedTxOuts</code></a><br></p>
-</td>
-<td width="50%" valign="top">
-<br>
 <p align="center"><a href="https://github.com/blinklabs-io/gouroboros"><img src="assets/logos/gouroboros.png" height="96" alt=""></a>
 </p>
 <h3 align="center"><a href="https://github.com/blinklabs-io/gouroboros">gOuroboros</a></h3>
@@ -57,8 +47,6 @@
 <img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/blinklabs-io/gouroboros/pull/3001">#3001 · Accept duplicate pre-Conway withdrawal accounts</a><br>
 <img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/blinklabs-io/gouroboros/pull/2999">#2999 · Accept duplicate Babbage auxiliary-data indexes</a><br></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <br>
 <p align="center"><a href="https://github.com/bloxbean/yaci-store"><img src="assets/logos/yaci-store.svg" height="96" alt=""></a>
@@ -71,6 +59,18 @@
 <img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/bloxbean/yaci-store/pull/1406">#1406 · Preserve epoch nonces across hard fork rollback</a><br>
 <img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/bloxbean/yaci-store/pull/1403">#1403 · Preserve governance state through ratification and enactment</a><br>
 <img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/bloxbean/yaci-store/pull/1401">#1401 · Fix native asset history pagination</a><br></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<br>
+<p align="center"><a href="https://github.com/IntersectMBO/cardano-ledger"><img src="assets/logos/intersect.png" height="96" alt=""></a>
+</p>
+<h3 align="center"><a href="https://github.com/IntersectMBO/cardano-ledger">cardano-ledger</a></h3>
+<p>The core implementation of Cardano’s ledger rules governing transaction validation, staking rewards and on-chain governance, written in Haskell.</p>
+<p><img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/IntersectMBO/cardano-ledger/pull/6071">#6071 · Execute Plutus scripts from sub-transactions and count their ExUnits</a><br>
+<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/IntersectMBO/cardano-ledger/pull/6277">#6277 · Reject maximum pledge leverage updates below one</a><br>
+<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/IntersectMBO/cardano-ledger/pull/6280">#6280 · Include Dijkstra subtransaction outputs in <code>producedTxOuts</code></a><br></p>
 </td>
 <td width="50%" valign="top">
 <br>
