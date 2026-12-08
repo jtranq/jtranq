@@ -8,88 +8,81 @@
 
 ## Cardano Ecosystem Contributions
 
+<table>
+<tr>
+<td width="50%" valign="top">
 <p align="center"><a href="https://github.com/cardano-foundation/cardano-ibc-incubator"><img src="assets/logos/cardano-foundation.png" height="96" alt=""></a>
 </p>
 <h3 align="center"><a href="https://github.com/cardano-foundation/cardano-ibc-incubator">cardano-ibc-incubator</a></h3>
-
-The Cardano Foundation’s implementation of IBC connectivity between Cardano and Cosmos.
-
-<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> [500+ merged PRs](https://github.com/cardano-foundation/cardano-ibc-incubator/pulls?q=is%3Apr+is%3Amerged+author%3Ajtranq)
-
-<br>
-
+<p>The Cardano Foundation’s implementation of IBC connectivity between Cardano and Cosmos.</p>
+<p><img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/cardano-foundation/cardano-ibc-incubator/pulls?q=is%3Apr+is%3Amerged+author%3Ajtranq">500+ merged PRs</a></p>
+</td>
+<td width="50%" valign="top">
 <p align="center"><a href="https://github.com/cardano-foundation/hermes-relayer"><img src="assets/logos/hermes-header.svg" height="96" alt="Hermes"></a>
 </p>
 <h3 align="center"><a href="https://github.com/cardano-foundation/hermes-relayer">hermes-relayer</a></h3>
-
-The Cardano Foundation’s fork of Hermes for relaying cross-chain messages between Cardano and Cosmos.
-
-<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> [80+ merged PRs](https://github.com/cardano-foundation/hermes-relayer/pulls?q=is%3Apr+is%3Amerged+author%3Ajtranq)
-
-<br>
-
+<p>The Cardano Foundation’s fork of Hermes for relaying cross-chain messages between Cardano and Cosmos.</p>
+<p><img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/cardano-foundation/hermes-relayer/pulls?q=is%3Apr+is%3Amerged+author%3Ajtranq">80+ merged PRs</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <p align="center"><a href="https://github.com/IntersectMBO/cardano-ledger"><img src="assets/logos/intersect.png" height="96" alt=""></a>
 </p>
 <h3 align="center"><a href="https://github.com/IntersectMBO/cardano-ledger">cardano-ledger</a></h3>
-
-The core implementation of Cardano’s ledger rules governing transaction validation, staking rewards and on-chain governance, written in Haskell.
-
-<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> [#6071 · Execute Plutus scripts from sub-transactions and count their ExUnits](https://github.com/IntersectMBO/cardano-ledger/pull/6071)<br>
-<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> [#6277 · Reject maximum pledge leverage updates below one](https://github.com/IntersectMBO/cardano-ledger/pull/6277)<br>
-<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> [#6280 · Include Dijkstra subtransaction outputs in `producedTxOuts`](https://github.com/IntersectMBO/cardano-ledger/pull/6280)<br>
-
-<br>
-
+<p>The core implementation of Cardano’s ledger rules governing transaction validation, staking rewards and on-chain governance, written in Haskell.</p>
+<p><img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/IntersectMBO/cardano-ledger/pull/6071">#6071 · Execute Plutus scripts from sub-transactions and count their ExUnits</a><br>
+<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/IntersectMBO/cardano-ledger/pull/6277">#6277 · Reject maximum pledge leverage updates below one</a><br>
+<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/IntersectMBO/cardano-ledger/pull/6280">#6280 · Include Dijkstra subtransaction outputs in <code>producedTxOuts</code></a><br></p>
+</td>
+<td width="50%" valign="top">
 <p align="center"><a href="https://github.com/blinklabs-io/gouroboros"><img src="assets/logos/gouroboros.png" height="96" alt=""></a>
 </p>
 <h3 align="center"><a href="https://github.com/blinklabs-io/gouroboros">gOuroboros</a></h3>
-
-The Go implementation of Cardano’s networking and consensus protocols, providing infrastructure for independent nodes and blockchain services.
-
-<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> [#3088 · Release snapshots before stopping](https://github.com/blinklabs-io/gouroboros/pull/3088)<br>
-<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> [#3055 · Share offset extraction across block decoders](https://github.com/blinklabs-io/gouroboros/pull/3055)<br>
-<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> [#3053 · Correct rolling nonce derivation and combination](https://github.com/blinklabs-io/gouroboros/pull/3053)<br>
-<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> [#3038 · Calculate DRep refunds from certificate amounts](https://github.com/blinklabs-io/gouroboros/pull/3038)<br>
-<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> [#3036 · Reject invalid optional transaction body field types](https://github.com/blinklabs-io/gouroboros/pull/3036)<br>
-<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> [#3034 · Restrict Conway VRF candidate switching to five slots](https://github.com/blinklabs-io/gouroboros/pull/3034)<br>
-<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> [#3032 · Compare opcert issue numbers during Praos selection](https://github.com/blinklabs-io/gouroboros/pull/3032)<br>
-<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> [#3030 · Validate block issuers against the leader snapshot](https://github.com/blinklabs-io/gouroboros/pull/3030)<br>
-<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> [#3003 · Reject null required block collections](https://github.com/blinklabs-io/gouroboros/pull/3003)<br>
-<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> [#3002 · Enforce era-specific transaction metadata label rules](https://github.com/blinklabs-io/gouroboros/pull/3002)<br>
-<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> [#3001 · Accept duplicate pre-Conway withdrawal accounts](https://github.com/blinklabs-io/gouroboros/pull/3001)<br>
-<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> [#2999 · Accept duplicate Babbage auxiliary-data indexes](https://github.com/blinklabs-io/gouroboros/pull/2999)<br>
-
-<br>
-
+<p>The Go implementation of Cardano’s networking and consensus protocols, providing infrastructure for independent nodes and blockchain services.</p>
+<p><img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/blinklabs-io/gouroboros/pull/3088">#3088 · Release snapshots before stopping</a><br>
+<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/blinklabs-io/gouroboros/pull/3055">#3055 · Share offset extraction across block decoders</a><br>
+<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/blinklabs-io/gouroboros/pull/3053">#3053 · Correct rolling nonce derivation and combination</a><br>
+<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/blinklabs-io/gouroboros/pull/3038">#3038 · Calculate DRep refunds from certificate amounts</a><br>
+<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/blinklabs-io/gouroboros/pull/3036">#3036 · Reject invalid optional transaction body field types</a><br>
+<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/blinklabs-io/gouroboros/pull/3034">#3034 · Restrict Conway VRF candidate switching to five slots</a><br>
+<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/blinklabs-io/gouroboros/pull/3032">#3032 · Compare opcert issue numbers during Praos selection</a><br>
+<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/blinklabs-io/gouroboros/pull/3030">#3030 · Validate block issuers against the leader snapshot</a><br>
+<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/blinklabs-io/gouroboros/pull/3003">#3003 · Reject null required block collections</a><br>
+<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/blinklabs-io/gouroboros/pull/3002">#3002 · Enforce era-specific transaction metadata label rules</a><br>
+<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/blinklabs-io/gouroboros/pull/3001">#3001 · Accept duplicate pre-Conway withdrawal accounts</a><br>
+<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/blinklabs-io/gouroboros/pull/2999">#2999 · Accept duplicate Babbage auxiliary-data indexes</a><br></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <p align="center"><a href="https://github.com/bloxbean/yaci-store"><img src="assets/logos/yaci-store.svg" height="96" alt=""></a>
 </p>
 <h3 align="center"><a href="https://github.com/bloxbean/yaci-store">Yaci Store</a></h3>
-
-A Java framework for indexing Cardano blockchain data and making it available to applications through APIs.
-
-<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> [#1417 · Save each transaction witness once](https://github.com/bloxbean/yaci-store/pull/1417)<br>
-<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> [#1415 · Index collateral-return datums and reference scripts](https://github.com/bloxbean/yaci-store/pull/1415)<br>
-<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> [#1413 · Require exact governance parent matching when no action is enacted](https://github.com/bloxbean/yaci-store/pull/1413)<br>
-<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> [#1406 · Preserve epoch nonces across hard fork rollback](https://github.com/bloxbean/yaci-store/pull/1406)<br>
-<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> [#1403 · Preserve governance state through ratification and enactment](https://github.com/bloxbean/yaci-store/pull/1403)<br>
-<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> [#1401 · Fix native asset history pagination](https://github.com/bloxbean/yaci-store/pull/1401)<br>
-
-<br>
-
+<p>A Java framework for indexing Cardano blockchain data and making it available to applications through APIs.</p>
+<p><img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/bloxbean/yaci-store/pull/1417">#1417 · Save each transaction witness once</a><br>
+<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/bloxbean/yaci-store/pull/1415">#1415 · Index collateral-return datums and reference scripts</a><br>
+<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/bloxbean/yaci-store/pull/1413">#1413 · Require exact governance parent matching when no action is enacted</a><br>
+<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/bloxbean/yaci-store/pull/1406">#1406 · Preserve epoch nonces across hard fork rollback</a><br>
+<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/bloxbean/yaci-store/pull/1403">#1403 · Preserve governance state through ratification and enactment</a><br>
+<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/bloxbean/yaci-store/pull/1401">#1401 · Fix native asset history pagination</a><br></p>
+</td>
+<td width="50%" valign="top">
 <p align="center"><a href="https://github.com/aiken-lang/aiken"><img src="assets/logos/aiken.png" height="96" alt=""></a>
 </p>
 <h3 align="center"><a href="https://github.com/aiken-lang/aiken">Aiken</a></h3>
-
-The programming language and compiler for smart contract development on Cardano.
-
-<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> [#1428 · Use byte offsets for EOF diagnostics](https://github.com/aiken-lang/aiken/pull/1428)<br>
-
-<br>
-
+<p>The programming language and compiler for smart contract development on Cardano.</p>
+<p><img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/aiken-lang/aiken/pull/1428">#1428 · Use byte offsets for EOF diagnostics</a><br></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <p align="center"><a href="https://github.com/Anastasia-Labs/lucid-evolution"><img src="assets/logos/lucid-evolution.svg" height="96" alt=""></a>
 </p>
 <h3 align="center"><a href="https://github.com/Anastasia-Labs/lucid-evolution">Lucid Evolution</a></h3>
-
-A community-developed TypeScript library for transaction construction and smart contract interaction on Cardano.
-
-<img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> [#734 · Upgrade evaluator and select ledger protocol](https://github.com/Anastasia-Labs/lucid-evolution/pull/734)<br>
+<p>A community-developed TypeScript library for transaction construction and smart contract interaction on Cardano.</p>
+<p><img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/Anastasia-Labs/lucid-evolution/pull/734">#734 · Upgrade evaluator and select ledger protocol</a><br></p>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
