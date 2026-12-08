@@ -11,6 +11,7 @@
 <table>
 <tr>
 <td width="50%" valign="top">
+<br>
 <p align="center"><a href="https://github.com/cardano-foundation/cardano-ibc-incubator"><img src="assets/logos/cardano-foundation.png" height="96" alt=""></a>
 </p>
 <h3 align="center"><a href="https://github.com/cardano-foundation/cardano-ibc-incubator">cardano-ibc-incubator</a></h3>
@@ -18,6 +19,7 @@
 <p><img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/cardano-foundation/cardano-ibc-incubator/pulls?q=is%3Apr+is%3Amerged+author%3Ajtranq">500+ merged PRs</a></p>
 </td>
 <td width="50%" valign="top">
+<br>
 <p align="center"><a href="https://github.com/cardano-foundation/hermes-relayer"><img src="assets/logos/hermes-header.svg" height="96" alt="Hermes"></a>
 </p>
 <h3 align="center"><a href="https://github.com/cardano-foundation/hermes-relayer">hermes-relayer</a></h3>
@@ -27,6 +29,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<br>
 <p align="center"><a href="https://github.com/IntersectMBO/cardano-ledger"><img src="assets/logos/intersect.png" height="96" alt=""></a>
 </p>
 <h3 align="center"><a href="https://github.com/IntersectMBO/cardano-ledger">cardano-ledger</a></h3>
@@ -36,6 +39,7 @@
 <img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/IntersectMBO/cardano-ledger/pull/6280">#6280 · Include Dijkstra subtransaction outputs in <code>producedTxOuts</code></a><br></p>
 </td>
 <td width="50%" valign="top">
+<br>
 <p align="center"><a href="https://github.com/blinklabs-io/gouroboros"><img src="assets/logos/gouroboros.png" height="96" alt=""></a>
 </p>
 <h3 align="center"><a href="https://github.com/blinklabs-io/gouroboros">gOuroboros</a></h3>
@@ -56,6 +60,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<br>
 <p align="center"><a href="https://github.com/bloxbean/yaci-store"><img src="assets/logos/yaci-store.svg" height="96" alt=""></a>
 </p>
 <h3 align="center"><a href="https://github.com/bloxbean/yaci-store">Yaci Store</a></h3>
@@ -68,6 +73,7 @@
 <img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/bloxbean/yaci-store/pull/1401">#1401 · Fix native asset history pagination</a><br></p>
 </td>
 <td width="50%" valign="top">
+<br>
 <p align="center"><a href="https://github.com/aiken-lang/aiken"><img src="assets/logos/aiken.png" height="96" alt=""></a>
 </p>
 <h3 align="center"><a href="https://github.com/aiken-lang/aiken">Aiken</a></h3>
@@ -77,6 +83,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<br>
 <p align="center"><a href="https://github.com/Anastasia-Labs/lucid-evolution"><img src="assets/logos/lucid-evolution.svg" height="96" alt=""></a>
 </p>
 <h3 align="center"><a href="https://github.com/Anastasia-Labs/lucid-evolution">Lucid Evolution</a></h3>
