@@ -53,7 +53,7 @@
 <br>
 <p align="center"><a href="https://github.com/blinklabs-io/cardano-mithril-stm"><img src="assets/logos/cardano-mithril-stm.svg" height="96" alt="cardano-mithril-stm"></a></p>
 <h3 align="center"><a href="https://github.com/blinklabs-io/cardano-mithril-stm">cardano-mithril-stm</a></h3>
-<p>A Go implementation of Mithril’s stake-based multisignature verification for authenticating certified Cardano data.</p>
+<p>The Go implementation of Mithril’s stake-based multisignature verification for authenticating certified Cardano data.</p>
 <p><img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/blinklabs-io/cardano-mithril-stm/pull/21">#21 · Accept optional SNARK signature metadata in concatenation proofs</a><br>
 <img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/blinklabs-io/cardano-mithril-stm/pull/19">#19 · Generate protocol constants and wire format definitions from mithril-stm</a><br>
 <img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/blinklabs-io/cardano-mithril-stm/pull/17">#17 · Add the Mithril Gopher logo and license badge to the README</a><br>
