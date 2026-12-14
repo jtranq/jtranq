@@ -1,0 +1,4 @@
+cardano-mithril-stm.svg
+Source: https://github.com/blinklabs-io/cardano-mithril-stm/blob/main/.github/assets/cardano-mithril-stm-logo.svg
+Mascot adapted from Renee French’s Go Gopher (https://go.dev/blog/gopher).
+Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
