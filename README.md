@@ -63,7 +63,6 @@
 <img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/blinklabs-io/cardano-mithril-stm/pull/10">#10 · Verify Mithril concatenation proofs without cgo</a><br>
 <img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/blinklabs-io/cardano-mithril-stm/pull/9">#9 · Decode Mithril aggregate keys and concatenation proofs</a><br>
 <img src="assets/git-merge.svg" width="16" height="16" alt="Merged"> <a href="https://github.com/blinklabs-io/cardano-mithril-stm/pull/8">#8 · Pin Mithril STM 0.13.0 compatibility vectors</a><br></p>
-<p><sub>Mascot adapted from Renee French’s <a href="https://go.dev/blog/gopher">Go Gopher</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</sub></p>
 </td>
 </tr>
 <tr>
