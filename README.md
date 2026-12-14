@@ -12,7 +12,7 @@
 <tr>
 <td width="50%" valign="top">
 <br>
-<p align="center"><a href="https://github.com/cardano-foundation/cardano-ibc-incubator"><img src="assets/logos/cardano-ibc-emblem.png" height="115" alt="Cardano IBC emblem"></a>
+<p align="center"><a href="https://github.com/cardano-foundation/cardano-ibc-incubator"><img src="assets/logos/cardano-ibc-emblem.png" height="125" alt="Cardano IBC emblem"></a>
 </p>
 <h3 align="center"><a href="https://github.com/cardano-foundation/cardano-ibc-incubator">cardano-ibc-incubator</a></h3>
 <p>The Cardano Foundation’s implementation of IBC connectivity between Cardano and Cosmos.</p>
